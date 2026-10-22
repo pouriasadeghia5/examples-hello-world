@@ -1,0 +1,393 @@
+{
+ "decks": [
+  {
+   "file": "ABO_2158201.pdf.txt",
+   "slides": 52,
+   "words": 2191,
+   "lines": 324,
+   "bullets": 265,
+   "numeric": 30,
+   "img_only_slides": 6
+  },
+  {
+   "file": "BREASTFEEDING_lecture_for_students_autumn1405_2158194.pdf.txt",
+   "slides": 141,
+   "words": 5379,
+   "lines": 1018,
+   "bullets": 685,
+   "numeric": 54,
+   "img_only_slides": 11
+  },
+  {
+   "file": "Bleeding_Disorder_-_Student_Class-_Final_2158196.pptx.txt",
+   "slides": 13,
+   "words": 11,
+   "lines": 3,
+   "bullets": 3,
+   "numeric": 0,
+   "img_only_slides": 12
+  },
+  {
+   "file": "Cutaneous_Bacterial_Infections_Dr_Rahimi_Students_1405.07_21.txt",
+   "slides": 61,
+   "words": 3411,
+   "lines": 405,
+   "bullets": 343,
+   "numeric": 38,
+   "img_only_slides": 8
+  },
+  {
+   "file": "Cyanotic_2158189.pptx.txt",
+   "slides": 37,
+   "words": 1749,
+   "lines": 210,
+   "bullets": 173,
+   "numeric": 33,
+   "img_only_slides": 9
+  },
+  {
+   "file": "DKA_Dr_Amini_2158188.pptx.txt",
+   "slides": 63,
+   "words": 1667,
+   "lines": 287,
+   "bullets": 180,
+   "numeric": 77,
+   "img_only_slides": 8
+  },
+  {
+   "file": "HX_PE_pptx_2158175.pptx.txt",
+   "slides": 30,
+   "words": 1209,
+   "lines": 137,
+   "bullets": 121,
+   "numeric": 10,
+   "img_only_slides": 3
+  },
+  {
+   "file": "Pediatric_Shock_Initial_Management_Dr_Rahimi_Students_1405_0.txt",
+   "slides": 72,
+   "words": 3276,
+   "lines": 688,
+   "bullets": 439,
+   "numeric": 73,
+   "img_only_slides": 4
+  },
+  {
+   "file": "RAP_2158193.pptx.txt",
+   "slides": 32,
+   "words": 1166,
+   "lines": 109,
+   "bullets": 86,
+   "numeric": 32,
+   "img_only_slides": 6
+  },
+  {
+   "file": "Respiratory_distress.final_._dr_kiani_2158184.pptx.txt",
+   "slides": 42,
+   "words": 1094,
+   "lines": 139,
+   "bullets": 90,
+   "numeric": 8,
+   "img_only_slides": 3
+  },
+  {
+   "file": "_PE_2158174.pptx.txt",
+   "slides": 111,
+   "words": 2691,
+   "lines": 394,
+   "bullets": 273,
+   "numeric": 74,
+   "img_only_slides": 35
+  },
+  {
+   "file": "__2158192.ppt.txt",
+   "slides": 141,
+   "words": 3174,
+   "lines": 422,
+   "bullets": 254,
+   "numeric": 51,
+   "img_only_slides": 63
+  },
+  {
+   "file": "__2158198.ppt.txt",
+   "slides": 139,
+   "words": 1388,
+   "lines": 311,
+   "bullets": 174,
+   "numeric": 24,
+   "img_only_slides": 66
+  },
+  {
+   "file": "croup_2__2158186.pptx.txt",
+   "slides": 86,
+   "words": 2092,
+   "lines": 285,
+   "bullets": 208,
+   "numeric": 54,
+   "img_only_slides": 23
+  },
+  {
+   "file": "epiglottitis_2158185.pptx.txt",
+   "slides": 49,
+   "words": 1284,
+   "lines": 133,
+   "bullets": 96,
+   "numeric": 21,
+   "img_only_slides": 10
+  },
+  {
+   "file": "growth_and_development_s_2158203.pptx.txt",
+   "slides": 25,
+   "words": 178,
+   "lines": 10,
+   "bullets": 8,
+   "numeric": 2,
+   "img_only_slides": 18
+  },
+  {
+   "file": "irritable_infant_2158197.pptx.txt",
+   "slides": 27,
+   "words": 1497,
+   "lines": 131,
+   "bullets": 93,
+   "numeric": 15,
+   "img_only_slides": 5
+  },
+  {
+   "file": "limping.studebt.1401_2158200.pdf.txt",
+   "slides": 53,
+   "words": 1809,
+   "lines": 354,
+   "bullets": 230,
+   "numeric": 26,
+   "img_only_slides": 11
+  },
+  {
+   "file": "neonatal_seizure_2158199.pptx.txt",
+   "slides": 28,
+   "words": 1159,
+   "lines": 142,
+   "bullets": 127,
+   "numeric": 22,
+   "img_only_slides": 7
+  },
+  {
+   "file": "new_jaundice-1405_2158202.ppt.txt",
+   "slides": 135,
+   "words": 3561,
+   "lines": 485,
+   "bullets": 366,
+   "numeric": 121,
+   "img_only_slides": 17
+  },
+  {
+   "file": "pharyngitis_for_student.403_2158195.pptx.txt",
+   "slides": 46,
+   "words": 1648,
+   "lines": 124,
+   "bullets": 91,
+   "numeric": 16,
+   "img_only_slides": 10
+  },
+  {
+   "file": "splenomegaly_2158187.pptx.txt",
+   "slides": 38,
+   "words": 1208,
+   "lines": 140,
+   "bullets": 92,
+   "numeric": 14,
+   "img_only_slides": 0
+  }
+ ],
+ "deck_totals": {
+  "files": 22,
+  "slides": 1421,
+  "words": 42842,
+  "bullets": 4397,
+  "numeric": 795,
+  "img_only": 335,
+  "uniq_bullets": 4073,
+  "uniq_numeric": 770
+ },
+ "transcripts": [
+  {
+   "file": "01_Voice_032_2155336.md",
+   "pearls_words": 3552,
+   "verb_words": 9147,
+   "pearl_lines": 213,
+   "uniq_new": 204
+  },
+  {
+   "file": "02_Voice_033_2155342.md",
+   "pearls_words": 3627,
+   "verb_words": 12031,
+   "pearl_lines": 184,
+   "uniq_new": 166
+  },
+  {
+   "file": "03_Voice_034_2155347.md",
+   "pearls_words": 5557,
+   "verb_words": 16115,
+   "pearl_lines": 341,
+   "uniq_new": 313
+  },
+  {
+   "file": "04_Voice_035_2155356.md",
+   "pearls_words": 2933,
+   "verb_words": 7235,
+   "pearl_lines": 185,
+   "uniq_new": 166
+  },
+  {
+   "file": "05_Voice_036_2155359.md",
+   "pearls_words": 2770,
+   "verb_words": 6605,
+   "pearl_lines": 179,
+   "uniq_new": 160
+  },
+  {
+   "file": "06_Voice_037_2155362.md",
+   "pearls_words": 3323,
+   "verb_words": 10470,
+   "pearl_lines": 189,
+   "uniq_new": 166
+  },
+  {
+   "file": "07_Voice_038_2155365.md",
+   "pearls_words": 2202,
+   "verb_words": 5688,
+   "pearl_lines": 128,
+   "uniq_new": 108
+  },
+  {
+   "file": "08_Voice_039_2155368.md",
+   "pearls_words": 3091,
+   "verb_words": 8704,
+   "pearl_lines": 209,
+   "uniq_new": 184
+  },
+  {
+   "file": "09_Voice_040_2155371.md",
+   "pearls_words": 2178,
+   "verb_words": 6208,
+   "pearl_lines": 132,
+   "uniq_new": 114
+  },
+  {
+   "file": "10_Voice_041_2155374.md",
+   "pearls_words": 3166,
+   "verb_words": 8399,
+   "pearl_lines": 178,
+   "uniq_new": 157
+  },
+  {
+   "file": "11_Voice_042_2155377.md",
+   "pearls_words": 2622,
+   "verb_words": 6807,
+   "pearl_lines": 150,
+   "uniq_new": 129
+  },
+  {
+   "file": "12_Voice_043_2155380.md",
+   "pearls_words": 3069,
+   "verb_words": 7811,
+   "pearl_lines": 168,
+   "uniq_new": 145
+  },
+  {
+   "file": "13_Voice_044_2155387.md",
+   "pearls_words": 2222,
+   "verb_words": 5158,
+   "pearl_lines": 128,
+   "uniq_new": 107
+  },
+  {
+   "file": "14_Voice_045_2155390.md",
+   "pearls_words": 2502,
+   "verb_words": 6364,
+   "pearl_lines": 156,
+   "uniq_new": 134
+  },
+  {
+   "file": "15_Voice_046_2155393.md",
+   "pearls_words": 2536,
+   "verb_words": 6223,
+   "pearl_lines": 182,
+   "uniq_new": 164
+  },
+  {
+   "file": "16_معاینه_کودکان__دکتر_طاهری_21553",
+   "pearls_words": 3681,
+   "verb_words": 9700,
+   "pearl_lines": 265,
+   "uniq_new": 235
+  },
+  {
+   "file": "17_ویس_اطفال_جلسه_۲_تاریخ_مبحث_است",
+   "pearls_words": 2700,
+   "verb_words": 8083,
+   "pearl_lines": 158,
+   "uniq_new": 133
+  },
+  {
+   "file": "18_ویس_اطفال_جلسه_۳_تاریخ_مبحث_است",
+   "pearls_words": 2426,
+   "verb_words": 5670,
+   "pearl_lines": 123,
+   "uniq_new": 109
+  },
+  {
+   "file": "19_ویس_اطفال_جلسه_۴_تاریخ_مبحث_است",
+   "pearls_words": 1689,
+   "verb_words": 5117,
+   "pearl_lines": 131,
+   "uniq_new": 114
+  }
+ ],
+ "transcript_totals": {
+  "files": 19,
+  "pearls_words": 55846,
+  "verb_words": 151535,
+  "pearl_lines": 3399,
+  "uniq_new": 3008,
+  "uniq_pearl_set": 3008
+ },
+ "qbank": [
+  {
+   "file": "کیوبی_اطفال_۱_کامران_احمدی_۱۴۰۴_2158261.md",
+   "pages": 312,
+   "words": 144856,
+   "question_heads": 92,
+   "answers": 347,
+   "numbers": 20716
+  },
+  {
+   "file": "کیوبی_اطفال_۲_کامران_احمدی_۱۴۰۴_2158262.md",
+   "pages": 286,
+   "words": 134238,
+   "question_heads": 74,
+   "answers": 274,
+   "numbers": 16319
+  },
+  {
+   "file": "کیوبی_اطفال_۳_کامران_احمدی_۱۴۰۴_2158263.md",
+   "pages": 436,
+   "words": 204937,
+   "question_heads": 122,
+   "answers": 443,
+   "numbers": 26191
+  }
+ ],
+ "qbank_totals": {
+  "files": 3,
+  "pages": 1034,
+  "words": 484031,
+  "answers": 1064,
+  "question_heads": 288
+ },
+ "nelson": {
+  "words": 691395,
+  "pages": 1010,
+  "words_per_page": 685
+ }
+}
